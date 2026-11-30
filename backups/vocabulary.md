@@ -1,12 +1,12 @@
 # 📚 PaperLex 社区词库
 
-共 **758 个词条**，来自 Supabase 公开词库。每周一自动更新；可使用 GitHub 搜索或浏览器查找（Ctrl / ⌘ + F）。
+共 **768 个词条**，来自 Supabase 公开词库。每周一自动更新；可使用 GitHub 搜索或浏览器查找（Ctrl / ⌘ + F）。
 
-其中 **758 个词条有例句**，**0 个词条待补例句**。统计随本次备份更新，不代表实时数量。
+其中 **768 个词条有例句**，**0 个词条待补例句**。统计随本次备份更新，不代表实时数量。
 
 本文件供查询与内容留存，历史版本可在 Git 提交记录中查看。包含公开词条内容，不含账号、私有历史或数据库权限配置。
 
-[动词](#section-verb)（135） · [形容词 / 副词](#section-adjective-adverb)（196） · [名词](#section-noun)（249） · [短语](#section-phrase)（178）
+[动词](#section-verb)（135） · [形容词 / 副词](#section-adjective-adverb)（197） · [名词](#section-noun)（256） · [短语](#section-phrase)（180）
 
 <a id="section-verb"></a>
 
@@ -2046,37 +2046,6 @@
 
 </details>
 
-<a id="entry-6f2f4339-68fc-5d9f-8b1a-65e3f65fe7e7"></a>
-
-### foster
-
-培育
-
-**领域**：通用
-
-**例句**
-
-> We hope this pioneer multi\-agent RL leaf sequencer can foster future research on machine learning for RTP\.
-
-**出处**：Multi\-Agent Reinforcement Learning Meets Leaf Sequencing in Radiotherapy · ICML · 2024\-07\-08
-
-**原文位置**：Abstract（原文例句）
-
-[查看来源](https://proceedings.mlr.press/v235/gao24g.html)
-
-**贡献者**：Jing Zhang · 原始词表
-
-<details>
-<summary>记录信息</summary>
-
-- ID：`6f2f4339-68fc-5d9f-8b1a-65e3f65fe7e7`
-- 创建时间：2026\-09\-11T09:29:10\.544505\+00:00
-- 更新时间：2026\-09\-11T09:29:10\.544505\+00:00
-- 修订版本：1
-- 导入来源：glossary\_v2\.md:L53
-
-</details>
-
 <a id="entry-a5edb3f3-546f-54f1-8d2e-61645847a2dd"></a>
 
 ### foster
@@ -3800,6 +3769,35 @@
 - 更新时间：2026\-09\-11T09:29:10\.544505\+00:00
 - 修订版本：1
 - 导入来源：glossary\_v2\.md:L60
+
+</details>
+
+<a id="entry-56363486-c0a0-4245-9b71-e1a30f462856"></a>
+
+### streamline
+
+简化
+
+**领域**：通用 / 计算机科学
+
+**例句**
+
+> Building on this, intelligent agents streamline practice across three levels: data management, clinical knowledge application, and support for human interaction\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`56363486-c0a0-4245-9b71-e1a30f462856`
+- 创建时间：2026\-11\-24T13:36:25\.586487\+00:00
+- 更新时间：2026\-11\-24T13:36:25\.586487\+00:00
+- 修订版本：1
+- 导入来源：
 
 </details>
 
@@ -9185,6 +9183,35 @@
 
 </details>
 
+<a id="entry-fcdc2ace-5bd0-46fc-ba42-5c246d220360"></a>
+
+### stringent
+
+严格的
+
+**领域**：通用
+
+**例句**
+
+> When agentic systems shift from assisting clinicians to delivering therapy directly, the safety requirements become more stringent\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`fcdc2ace-5bd0-46fc-ba42-5c246d220360`
+- 创建时间：2026\-11\-26T08:32:20\.450911\+00:00
+- 更新时间：2026\-11\-26T08:32:20\.450911\+00:00
+- 修订版本：1
+- 导入来源：
+
+</details>
+
 <a id="entry-b4ebea98-d83a-547b-9e6a-fa2ba940feee"></a>
 
 ### subpar
@@ -12058,6 +12085,35 @@
 
 </details>
 
+<a id="entry-eb5f3393-fd5c-492e-96b5-7be231bbc88b"></a>
+
+### dementia
+
+痴呆症
+
+**领域**：医学
+
+**例句**
+
+> VChatter simulates social interactions for exposure therapy, while PDC30 offers psychoeducational support for dementia caregivers\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`eb5f3393-fd5c-492e-96b5-7be231bbc88b`
+- 创建时间：2026\-11\-26T08:36:08\.886683\+00:00
+- 更新时间：2026\-11\-26T08:36:08\.886683\+00:00
+- 修订版本：1
+- 导入来源：
+
+</details>
+
 <a id="entry-eede981e-2ce3-5d0f-9105-a95f16ae4c02"></a>
 
 ### deployment
@@ -12335,6 +12391,35 @@
 
 </details>
 
+<a id="entry-950e4cff-2aef-4e62-8dc4-f62064c437ae"></a>
+
+### dissemination
+
+传播
+
+**领域**：通用
+
+**例句**
+
+> This section is organized around these two functions: knowledge creation in biomedical research and knowledge dissemination in medical education\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`950e4cff-2aef-4e62-8dc4-f62064c437ae`
+- 创建时间：2026\-11\-27T10:44:00\.69779\+00:00
+- 更新时间：2026\-11\-27T10:44:00\.69779\+00:00
+- 修订版本：1
+- 导入来源：
+
+</details>
+
 <a id="entry-e9c0e3f8-3155-4a4b-b61a-2ce11523391d"></a>
 
 ### dissent
@@ -12514,6 +12599,35 @@
 - 更新时间：2026\-09\-11T09:29:10\.544505\+00:00
 - 修订版本：1
 - 导入来源：glossary\_v2\.md:L260
+
+</details>
+
+<a id="entry-53a8ff60-68ee-4574-a242-b7ebd73bbce1"></a>
+
+### engagement
+
+参与，投入程度
+
+**领域**：通用
+
+**例句**
+
+> For this group, agentic systems provide scalable and on\-demand engagement by using memory and persona conditioning to support care delivery\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`53a8ff60-68ee-4574-a242-b7ebd73bbce1`
+- 创建时间：2026\-11\-24T13:48:18\.467611\+00:00
+- 更新时间：2026\-11\-24T13:48:18\.467611\+00:00
+- 修订版本：1
+- 导入来源：
 
 </details>
 
@@ -13957,6 +14071,35 @@
 - 更新时间：2026\-11\-06T12:39:07\.919223\+00:00
 - 修订版本：2
 - 导入来源：glossary\_v2\.md:L296
+
+</details>
+
+<a id="entry-e1583cb8-4919-4b94-9ddd-2adee4c21478"></a>
+
+### jurisdiction
+
+辖区
+
+**领域**：通用
+
+**例句**
+
+> \[199\] builds an agentic system for assessing medical device compliance across different legal jurisdictions, useful for manufacturers interacting with varied regulatory bodies\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`e1583cb8-4919-4b94-9ddd-2adee4c21478`
+- 创建时间：2026\-11\-27T12:50:33\.137658\+00:00
+- 更新时间：2026\-11\-27T12:50:33\.137658\+00:00
+- 修订版本：1
+- 导入来源：
 
 </details>
 
@@ -15552,6 +15695,35 @@
 
 </details>
 
+<a id="entry-2100a9c7-80e1-491e-a83e-e05f9acd7dc4"></a>
+
+### proteomic
+
+蛋白质组学
+
+**领域**：医学
+
+**例句**
+
+> The scale and complexity of genomic and proteomic data, high\-resolution microscopy, and large biomedical text corpora pose specific challenges\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`2100a9c7-80e1-491e-a83e-e05f9acd7dc4`
+- 创建时间：2026\-11\-27T10:51:21\.575366\+00:00
+- 更新时间：2026\-11\-27T10:51:21\.575366\+00:00
+- 修订版本：1
+- 导入来源：
+
+</details>
+
 <a id="entry-81da2d24-8b65-54a4-81f2-b9d80cec021b"></a>
 
 ### prototype
@@ -16132,6 +16304,35 @@
 - 更新时间：2026\-09\-11T09:29:10\.544505\+00:00
 - 修订版本：1
 - 导入来源：glossary\_v2\.md:L284
+
+</details>
+
+<a id="entry-cd042769-e073-475e-a2b1-a9fa4a94c285"></a>
+
+### rubrics
+
+评分标准
+
+**领域**：通用 / 计算机科学
+
+**例句**
+
+> In practice, we recommend future papers employing LLM judges should report \(1\) agreement with clinicians, \(2\) judging prompts and rubrics, \(3\) evidence\-conditioning protocols, and \(4\) judging cost relative to human review\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`cd042769-e073-475e-a2b1-a9fa4a94c285`
+- 创建时间：2026\-11\-30T11:44:54\.315158\+00:00
+- 更新时间：2026\-11\-30T11:44:54\.315158\+00:00
+- 修订版本：1
+- 导入来源：
 
 </details>
 
@@ -17151,6 +17352,35 @@
 - 更新时间：2026\-09\-11T09:29:10\.544505\+00:00
 - 修订版本：1
 - 导入来源：glossary\_v2\.md:L280
+
+</details>
+
+<a id="entry-ba46a8b2-cebe-46fe-8d0c-43e3d833733e"></a>
+
+### tier
+
+层面
+
+**领域**：通用
+
+**例句**
+
+> Evaluation increasingly extends beyond task accuracy to assess clinical integration and institutional alignment along three tiers\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`ba46a8b2-cebe-46fe-8d0c-43e3d833733e`
+- 创建时间：2026\-11\-30T08:53:07\.042386\+00:00
+- 更新时间：2026\-11\-30T08:53:07\.042386\+00:00
+- 修订版本：1
+- 导入来源：
 
 </details>
 
@@ -18879,6 +19109,35 @@
 - 更新时间：2026\-11\-06T12:39:07\.919223\+00:00
 - 修订版本：2
 - 导入来源：glossary\_v2\.md:L407
+
+</details>
+
+<a id="entry-82003bf1-1058-4059-982c-88e8c55fe398"></a>
+
+### clinical encounters
+
+临床就诊
+
+**领域**：医学
+
+**例句**
+
+> A central application is simulating clinical encounters for skill development\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`82003bf1-1058-4059-982c-88e8c55fe398`
+- 创建时间：2026\-11\-27T12:21:29\.855499\+00:00
+- 更新时间：2026\-11\-27T12:21:29\.855499\+00:00
+- 修订版本：1
+- 导入来源：
 
 </details>
 
@@ -21839,6 +22098,35 @@
 - 更新时间：2026\-09\-11T09:29:10\.544505\+00:00
 - 修订版本：1
 - 导入来源：glossary\_v2\.md:L376
+
+</details>
+
+<a id="entry-f00b985c-58f0-4427-88f9-8145d05f1867"></a>
+
+### perioperative phases
+
+围手术期的各个阶段
+
+**领域**：医学
+
+**例句**
+
+> SurgBox addresses surgical education by coordinating agents across perioperative phases and acting as a real\-time copilot, giving surgeons a controlled environment to rehearse complex procedures\.
+
+**出处**：A comprehensive survey of AI agents in healthcare · Journal of Biomedical Informatics · 2026\-07
+
+[查看来源](https://doi.org/10.1016/j.jbi.2026.105045)
+
+**贡献者**：jizhang02
+
+<details>
+<summary>记录信息</summary>
+
+- ID：`f00b985c-58f0-4427-88f9-8145d05f1867`
+- 创建时间：2026\-11\-27T12:27:56\.028548\+00:00
+- 更新时间：2026\-11\-27T12:27:56\.028548\+00:00
+- 修订版本：1
+- 导入来源：
 
 </details>
 
