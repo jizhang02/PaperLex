@@ -2,7 +2,7 @@
 
 从阅读中来，到研究中去。面向计算机科学、医学与交叉领域的中英双语词汇库。
 
-**[🌐 在线使用](https://jizhang02.github.io/Vocabulary-in-Compurter-Science-Paper/)** · [🚀 部署指南](docs/DEPLOYMENT.md) · [🏷️ 分类说明](docs/CLASSIFICATION.md) · [🛠️ 维护指南](docs/MAINTENANCE.md)
+**[🌐 在线使用](https://jizhang02.github.io/PaperLex/)** · [🚀 部署指南](docs/DEPLOYMENT.md) · [🏷️ 分类说明](docs/CLASSIFICATION.md) · [🛠️ 维护指南](docs/MAINTENANCE.md)
 
 ## ✨ 功能概览
 
@@ -20,7 +20,6 @@
 | 🩺 医学 | 医学及基础生物医学背景词汇 |
 | 📐 数学 | 数学、统计与概率相关术语 |
 
-一个词可以属于多个领域。原“机器学习”“计算机视觉”“自然语言处理”标签统一归入“计算机科学”。
 
 > 📖 例句区分论文摘录与明确标注的自拟例句，支持查看出处。释义与分类仍可继续校订，详见[词库维护说明](docs/MAINTENANCE.md#例句与出处)。
 
