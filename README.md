@@ -54,3 +54,7 @@ python -m http.server 8765 --bind 127.0.0.1 --directory docs
 | 原始 Markdown 词表 | [V2 词表](docs/glossary_v2.md) · [历史词表](docs/glossary.md) |
 
 项目发起者：Jing Zhang · [GitHub](https://github.com/jizhang02)
+
+## 许可证
+
+PaperLex 的项目代码采用 [MIT 许可证](LICENSE)。转载或再分发词库内容（包括社区贡献和论文摘录）时，请另行确认相应的授权。
